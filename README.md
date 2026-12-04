@@ -83,8 +83,11 @@ GND  -----| GND           |
              |
              v
       Wokwi Serial Monitor
+---
 
-## output
+
+
+##OUTPUT
 <img width="960" height="1280" alt="WhatsApp Image 2026-12-04 at 9 52 48 AM" src="https://github.com/user-attachments/assets/869ef3ff-b43a-473b-9ef5-71529c714ead" />
 
 
